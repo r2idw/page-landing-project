@@ -1,0 +1,221 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    padding: 0;
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.header {
+    background: #1f2937;   
+}
+.main-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    justify-content: space-between;
+    padding: 10px; 
+
+}
+.main-header .hero-main { 
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);    
+    margin: 88px;       
+}
+
+.main-header .hero-main > * { 
+    grid-column: span 6;
+}
+.main-header .hero-main button{     
+    background: #3882f6;
+    font-size: 18px;
+    width: 100px;
+    height: 50px; 
+    font-weight: 900;        
+    color: #f9faf8;
+}
+.main-header .hero-main h1 {
+       color: #e5e7eb;
+       margin-bottom: 0; 
+       font-size: 48px;     
+       font-weight: 900;       
+}
+
+.main-header .img-frame {
+    display: flex;
+    justify-content: center;
+    align-items: center;       
+    color: #e5e7eb;
+    width: 820px;
+    margin: 88px;    
+     
+        
+}
+.main-header .img-frame img{ 
+    height: auto;
+    border-radius: 5px;
+    border-left: 5px solid #3882f6;   
+    width: 100%;
+    height: auto;         
+          
+}
+
+.navigate-bar {
+    display: flex;    
+    background: #3882f6;
+    padding: 10px;  
+    justify-content: center; 
+    align-items: center;    
+           
+}
+.navigate-bar #hero-logo {
+    margin-left: 0;
+    margin-right: auto;
+}
+nav a {
+    color: #e5e7eb;
+    font-size: 18px;
+    font-weight: 900;
+    text-decoration: none;
+}
+ul li {
+    list-style: none;
+    margin: 10px;
+    display: inline;    
+}
+
+.header #hero-logo {    
+    color: #f9faf8;    
+    font-size: 24;    
+}
+.header p {
+    color: #e5e7eb;
+    font-size: 18px;    
+}
+
+.main-random {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    align-items: center;   
+}
+.main-random h1 {
+    font-size: 36px;
+    font-weight: 900;
+    margin: 0;
+    color: #1f2937;
+}
+
+.main-random .text-squares {
+    display: grid;     
+    padding: 60px;        
+    grid-template-columns: repeat(4, 1fr);      
+    color: #f9faf8;       
+}
+.main-random .text-squares div {    
+   border: 3px solid #3882f6;
+   height: 210px;   
+   background: #f9faf8;
+   border-radius: 10px;
+   margin: 0 26px;
+   margin-bottom: 5px;   
+    
+}
+.main-random .text-squares p {    
+   color: #1f2937;   
+   margin: auto 26px;
+   text-align: center; 
+}
+
+.quote-section {
+    background: #e5e7eb;
+    padding: 80px 40px;
+}
+.quote-section p {
+    font-size: 36px;
+    color: #1f2937;    
+    font-weight: 300;
+}
+.quote-section strong {    
+    color: #1f2937;   
+    font-size: 30px;
+    font-weight: 900;   
+    float: right;        
+}
+
+.call-action-section {  
+    display: flex;
+    justify-items: center;       
+    background: #f9faf8;
+    height: 380px;
+    padding: 60px;    
+    
+}
+.call-to-action {
+    display: flex;  
+    margin: auto; 
+    justify-content: space-between;
+    padding: 30px;    
+    border-radius: 4px;    
+    width: 80%;    
+    color: #f9faf8;
+    background: #3882f6;
+}
+
+.call-to-action .call-text-container {
+    width: 70%;         
+    padding: 10px;   
+   
+}
+
+.call-to-action .call-text-container #header-call-text {   
+    font-size: 20px; 
+    margin-bottom: 1; 
+    padding-bottom: 0; 
+    font-weight: 900;
+}
+.call-to-action .call-text-container > *{   
+    margin: 0 auto;
+    width: 100%;  
+    max-width: fit-content; 
+    margin-left: 10%;
+
+    
+}
+.call-to-action .call-text-container  #call-text {   
+    font-size: 18px;
+    
+    
+}
+
+.call-to-action .button-container {      
+   width: 30%;   
+   display: flex;
+   align-items: center;       
+   padding: 10px;   
+}
+
+.call-to-action .button-container button {   
+    border-radius: 3px;    
+    border: 1px solid #f9faf8;
+    color: #f9faf8;    
+    width: 120px;    
+    font-weight: 900;
+    margin-left: auto; 
+    cursor: pointer;
+    margin-right: 25%;     
+    height: 35px;
+    background: none;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background: #1f2937;    
+}
+footer p {
+    color: #f9faf8;
+    
+}
